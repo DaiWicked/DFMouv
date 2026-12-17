@@ -1,0 +1,9 @@
+# 本地逆向工具链
+.tools/
+
+# jadx 输出（体积大、可再生，按需入库时删除此行）
+decompiled/
+
+# 系统杂项
+Thumbs.db
+Desktop.ini
